@@ -1,8 +1,8 @@
 ---
-layout: post
 title: "Welcome to my blog"
 date: 2026-12-31 09:00:00 +0000
-categories: meta
+categories: [Meta]
+tags: [welcome]
 ---
 
 Hello, and welcome! This is the first real post on this blog.
