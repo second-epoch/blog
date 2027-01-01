@@ -1,8 +1,6 @@
 ---
 title: "Getting started with Jekyll"
 date: 2026-12-20 09:00:00 +0000
-categories: [Meta]
-tags: [jekyll]
 ---
 
 This site is built with [Jekyll](https://jekyllrb.com/) and hosted for free on [GitHub Pages](https://pages.github.com/).
