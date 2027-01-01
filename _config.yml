@@ -1,19 +1,28 @@
 title: Second Epoch
-email: your-email@example.com
 description: >-
-  Notes, projects, and things worth writing down.
+  Notes on AI, computer science, and math.
 baseurl: "/blog"
 url: "https://second-epoch.github.io"
-github_username: second-epoch
 
-theme: minima
-minima:
-  skin: classic
-  social_links:
-    github: second-epoch
+remote_theme: mmistakes/so-simple-theme
+skin: "default"
+
+locale: en-US
+date_format: "%B %-d, %Y"
+read_time: true
+mathjax: true
+
+author:
+  name: Second Epoch
+  email: your-email@example.com
+  links:
+    - title: GitHub
+      url: https://github.com/second-epoch
 
 plugins:
+  - jekyll-include-cache
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 markdown: kramdown
 
